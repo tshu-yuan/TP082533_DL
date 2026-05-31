@@ -1,0 +1,12 @@
+[project]
+name = "ty-dl-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "streamlit>=1.57.0",
+    "tensorflow>=2.21.0",
+]
